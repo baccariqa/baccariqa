@@ -136,6 +136,6 @@ Os projetos públicos são exemplos de portfólio. Código e soluções internas
 
 # 📊 GitHub Stats
 
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=baccariqa&theme=dracula&hide_border=false&hide_rank=true)<br/>
+![Estatísticas do GitHub](./profile/stats.svg)<br/>
 ![GitHub contribution streak](https://github-readme-streak-stats.herokuapp.com/?user=baccariqa&theme=dracula&hide_border=false)<br/>
-![Most used languages](https://github-readme-stats.vercel.app/api/top-langs/?username=baccariqa&theme=dracula&hide_border=false&layout=compact)
+![Linguagens mais usadas](./profile/top-langs.svg)

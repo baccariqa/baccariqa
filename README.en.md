@@ -136,6 +136,6 @@ Public repositories are portfolio examples. Internal company code and solutions 
 
 # 📊 GitHub Stats
 
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=baccariqa&theme=dracula&hide_border=false&hide_rank=true)<br/>
+![GitHub stats](./profile/stats.svg)<br/>
 ![GitHub contribution streak](https://github-readme-streak-stats.herokuapp.com/?user=baccariqa&theme=dracula&hide_border=false)<br/>
-![Most used languages](https://github-readme-stats.vercel.app/api/top-langs/?username=baccariqa&theme=dracula&hide_border=false&layout=compact)
+![Most used languages](./profile/top-langs.svg)
